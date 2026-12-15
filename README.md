@@ -1,5 +1,6 @@
 # 9VMS and Database Security: Exploring Data Breach History and Digital Privacy
 
+
 ## Introduction
 
 Database security and digital privacy have become increasingly important in today's interconnected world. Historical cybersecurity incidents highlight the challenges individuals, businesses, and security professionals face in protecting sensitive information.
